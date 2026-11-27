@@ -1,3 +1,4 @@
+hi please help me with cubevil I'm using lower device snapdragon 439 adreno 505 can you please suit your app o my device? thanks a lot!
 # Contributing
 
 The tree is complete: every unit compiles to the original bytes. Work now is on readability (names,
